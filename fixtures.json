@@ -1,20 +1,6 @@
 {
-  "updated": "2026-11-28T17:30:52.157Z",
+  "updated": "2026-12-05T02:54:10.491Z",
   "fixtures": [
-    {
-      "start": "2026-11-21T13:05:00+11:00",
-      "sport": "AFLW",
-      "comp": "Preliminary Finals",
-      "title": "North Melbourne v Sydney",
-      "venue": "IKON Park, Melbourne",
-      "watch": [
-        "Fox Footy",
-        "Kayo",
-        "7plus"
-      ],
-      "local": true,
-      "src": "aflw"
-    },
     {
       "start": "2026-11-21T16:05:00+11:00",
       "sport": "AFLW",
